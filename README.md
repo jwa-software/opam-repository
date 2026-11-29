@@ -1,0 +1,33 @@
+# opam-repository
+
+An opam repository of the packages that `jwa-software` publishes. It holds metadata only: each version of a package names the exact commit of its source, and opam downloads the source from that commit.
+
+## Packages
+
+| Package | Version | Source commit | Tag | License |
+|:---|:---|:---|:---|:---|
+| `rocq-jw` | 0.1.0 | [`52bc102`](https://github.com/jwa-software/JW/commit/52bc102f9e921357ab8f3542a01145f24445febf) | [`v0.1.0`](https://github.com/jwa-software/JW/tree/v0.1.0) | MIT |
+
+**`rocq-jw`** is [JW](https://github.com/jwa-software/JW), a layered Rocq library under the logical root `JW`. It needs `rocq-core` 9.3.
+
+## Install
+
+1. **Add the repository** to the active switch, once:
+
+   ```
+   opam repository add jwa-software git+https://github.com/jwa-software/opam-repository.git
+   ```
+
+2. **Install a version** by its number:
+
+   ```
+   opam install rocq-jw.0.1.0
+   ```
+
+3. **Compile with `-noinit`**, as JW itself is built: `rocq compile -noinit <file>.v`, or in a dune project as the [usage guide of JW](https://github.com/jwa-software/JW/blob/main/docs/usage.md) describes.
+
+**To depend on a version** from an opam package of your own, write `depends: [ "rocq-jw" {= "0.1.0"} ]` in its opam file and add the repository as in step 1.
+
+## License
+
+The files of this repository are dedicated to the public domain under [CC0 1.0](LICENSE). Each package carries its own license, named in the `license:` field of its `opam` file and listed in the table above.
