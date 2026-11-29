@@ -6,6 +6,7 @@ An opam repository of the packages that `jwa-software` publishes. It holds metad
 
 | Package | Version | Source commit | Tag | License |
 |:---|:---|:---|:---|:---|
+| `rocq-jw` | 0.2.2 | [`29f5570`](https://github.com/jwa-software/JW/commit/29f5570b6e1eae78d7ccea6da4f6aa901f73bfd7) | [`v0.2.2`](https://github.com/jwa-software/JW/tree/v0.2.2) | PolyForm Noncommercial 1.0.0 |
 | `rocq-jw` | 0.2.1 | [`763811b`](https://github.com/jwa-software/JW/commit/763811b6408c508ee5c43606c6e969c756e2a4ec) | [`v0.2.1`](https://github.com/jwa-software/JW/tree/v0.2.1) | PolyForm Noncommercial 1.0.0 |
 | `rocq-jw` | 0.2.0 | [`3aa987a`](https://github.com/jwa-software/JW/commit/3aa987a650ebe380b82861f6f11dd2dd5d47027d) | [`v0.2.0`](https://github.com/jwa-software/JW/tree/v0.2.0) | PolyForm Noncommercial 1.0.0 |
 | `rocq-jw` | 0.1.0 | [`52bc102`](https://github.com/jwa-software/JW/commit/52bc102f9e921357ab8f3542a01145f24445febf) | [`v0.1.0`](https://github.com/jwa-software/JW/tree/v0.1.0) | MIT |
@@ -23,12 +24,12 @@ An opam repository of the packages that `jwa-software` publishes. It holds metad
 2. **Install a version** by its number:
 
    ```
-   opam install rocq-jw.0.2.1
+   opam install rocq-jw.0.2.2
    ```
 
 3. **Compile with `-noinit`**, as JW itself is built: `rocq compile -noinit <file>.v`, or in a dune project as the [usage guide of JW](https://github.com/jwa-software/JW/blob/main/docs/usage.md) describes.
 
-**To depend on a version** from an opam package of your own, write `depends: [ "rocq-jw" {= "0.2.1"} ]` in its opam file and add the repository as in step 1.
+**To depend on a version** from an opam package of your own, write `depends: [ "rocq-jw" {= "0.2.2"} ]` in its opam file and add the repository as in step 1.
 
 ## License
 
