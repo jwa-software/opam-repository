@@ -6,6 +6,7 @@ An opam repository of the packages that `jwa-software` publishes. It holds metad
 
 | Package | Version | Source commit | Tag | License |
 |:---|:---|:---|:---|:---|
+| `rocq-principia` | 0.19.0 | [`0e119fc`](https://github.com/jwa-software/rocq-principia/commit/0e119fcc477b5da4fdeb8466003b6511482676a0) | [`v0.19.0`](https://github.com/jwa-software/rocq-principia/tree/v0.19.0) | PolyForm Noncommercial 1.0.0 |
 | `rocq-principia` | 0.18.5 | [`4196ce1`](https://github.com/jwa-software/rocq-principia/commit/4196ce1695efc71d34c98e078e3259ad0b75b26f) | [`v0.18.5`](https://github.com/jwa-software/rocq-principia/tree/v0.18.5) | PolyForm Noncommercial 1.0.0 |
 | `rocq-principia` | 0.18.4 | [`e5509c1`](https://github.com/jwa-software/rocq-principia/commit/e5509c16990aaa588da1f03cb0fb1583061839f7) | [`v0.18.4`](https://github.com/jwa-software/rocq-principia/tree/v0.18.4) | PolyForm Noncommercial 1.0.0 |
 | `rocq-principia` | 0.18.3 | [`75b3886`](https://github.com/jwa-software/rocq-principia/commit/75b38866c8e5754051184cd24e183ae31593b69c) | [`v0.18.3`](https://github.com/jwa-software/rocq-principia/tree/v0.18.3) | PolyForm Noncommercial 1.0.0 |
@@ -58,12 +59,12 @@ An opam repository of the packages that `jwa-software` publishes. It holds metad
 2. **Install a version** by its number:
 
    ```
-   opam install rocq-principia.0.18.5
+   opam install rocq-principia.0.19.0
    ```
 
 3. **Compile with `-noinit`**, as Principia itself is built: `rocq compile -noinit <file>.v`, or in a dune project as the [usage guide of Principia](https://github.com/jwa-software/rocq-principia/blob/main/docs/usage.md) describes.
 
-**To depend on a version** from an opam package of your own, write `depends: [ "rocq-principia" {= "0.18.5"} ]` in its opam file and add the repository as in step 1.
+**To depend on a version** from an opam package of your own, write `depends: [ "rocq-principia" {= "0.19.0"} ]` in its opam file and add the repository as in step 1.
 
 ## License
 
