@@ -6,6 +6,7 @@ An opam repository of the packages that `jwa-software` publishes. It holds metad
 
 | Package | Version | Source commit | Tag | License |
 |:---|:---|:---|:---|:---|
+| `rocq-principia` | 0.17.0 | [`c38bb87`](https://github.com/jwa-software/rocq-principia/commit/c38bb87f8c47da450c240637428c50076451e411) | [`v0.17.0`](https://github.com/jwa-software/rocq-principia/tree/v0.17.0) | PolyForm Noncommercial 1.0.0 |
 | `rocq-jw` | 0.16.2 | [`71d90e4`](https://github.com/jwa-software/JW/commit/71d90e498d10a10865c623ce8d21f0a072651c69) | [`v0.16.2`](https://github.com/jwa-software/JW/tree/v0.16.2) | PolyForm Noncommercial 1.0.0 |
 | `rocq-jw` | 0.16.1 | [`e0a5423`](https://github.com/jwa-software/JW/commit/e0a54236f4e67caad027e3211873b83ce19f05af) | [`v0.16.1`](https://github.com/jwa-software/JW/tree/v0.16.1) | PolyForm Noncommercial 1.0.0 |
 | `rocq-jw` | 0.16.0 | [`544d95c`](https://github.com/jwa-software/JW/commit/544d95c38d0a14077cc67c869d8c118b66630c17) | [`v0.16.0`](https://github.com/jwa-software/JW/tree/v0.16.0) | PolyForm Noncommercial 1.0.0 |
@@ -34,6 +35,8 @@ An opam repository of the packages that `jwa-software` publishes. It holds metad
 | `rocq-jw` | 0.2.0 | [`3aa987a`](https://github.com/jwa-software/JW/commit/3aa987a650ebe380b82861f6f11dd2dd5d47027d) | [`v0.2.0`](https://github.com/jwa-software/JW/tree/v0.2.0) | PolyForm Noncommercial 1.0.0 |
 | `rocq-jw` | 0.1.0 | [`52bc102`](https://github.com/jwa-software/JW/commit/52bc102f9e921357ab8f3542a01145f24445febf) | [`v0.1.0`](https://github.com/jwa-software/JW/tree/v0.1.0) | MIT |
 
+**`rocq-principia`** is [Principia](https://github.com/jwa-software/rocq-principia), a layered Rocq library under the logical root `Principia`. It needs `rocq-core` 9.3.
+
 **`rocq-jw`** is [JW](https://github.com/jwa-software/JW), a layered Rocq library under the logical root `JW`. It needs `rocq-core` 9.3.
 
 ## Install
@@ -47,12 +50,12 @@ An opam repository of the packages that `jwa-software` publishes. It holds metad
 2. **Install a version** by its number:
 
    ```
-   opam install rocq-jw.0.16.2
+   opam install rocq-principia.0.17.0
    ```
 
-3. **Compile with `-noinit`**, as JW itself is built: `rocq compile -noinit <file>.v`, or in a dune project as the [usage guide of JW](https://github.com/jwa-software/JW/blob/main/docs/usage.md) describes.
+3. **Compile with `-noinit`**, as Principia itself is built: `rocq compile -noinit <file>.v`, or in a dune project as the [usage guide of Principia](https://github.com/jwa-software/rocq-principia/blob/main/docs/usage.md) describes.
 
-**To depend on a version** from an opam package of your own, write `depends: [ "rocq-jw" {= "0.5.2"} ]` in its opam file and add the repository as in step 1.
+**To depend on a version** from an opam package of your own, write `depends: [ "rocq-principia" {= "0.17.0"} ]` in its opam file and add the repository as in step 1.
 
 ## License
 
