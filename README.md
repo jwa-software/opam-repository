@@ -6,6 +6,7 @@ An opam repository of the packages that `jwa-software` publishes. It holds metad
 
 | Package | Version | Source commit | Tag | License |
 |:---|:---|:---|:---|:---|
+| `rocq-principia` | 0.34.0 | [`436bed2`](https://github.com/jwa-software/rocq-principia/commit/436bed23768ae3cae8a31f874f62961e2ea05787) | [`v0.34.0`](https://github.com/jwa-software/rocq-principia/tree/v0.34.0) | PolyForm Noncommercial 1.0.0 |
 | `rocq-principia` | 0.33.0 | [`31c05b2`](https://github.com/jwa-software/rocq-principia/commit/31c05b2a0de426ed7db4636946f5cd4832a76f9f) | [`v0.33.0`](https://github.com/jwa-software/rocq-principia/tree/v0.33.0) | PolyForm Noncommercial 1.0.0 |
 | `rocq-principia` | 0.32.0 | [`b53242e`](https://github.com/jwa-software/rocq-principia/commit/b53242e455462ab186115253f4edab439dfd78b8) | [`v0.32.0`](https://github.com/jwa-software/rocq-principia/tree/v0.32.0) | PolyForm Noncommercial 1.0.0 |
 | `rocq-principia` | 0.31.0 | [`0b8ee80`](https://github.com/jwa-software/rocq-principia/commit/0b8ee808dbea08ed2b2de54e40e40a825d6cab41) | [`v0.31.0`](https://github.com/jwa-software/rocq-principia/tree/v0.31.0) | PolyForm Noncommercial 1.0.0 |
